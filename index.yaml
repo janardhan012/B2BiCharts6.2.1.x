@@ -4,8 +4,8 @@ entries:
   - annotations:
       charts.openshift.io/name: IBM Sterling B2B Integrator
     apiVersion: v2
-    appVersion: 6.2.1.3_1
-    created: "2026-11-30T12:27:24.260892648-05:00"
+    appVersion: 6.2.1.3_2
+    created: "2026-12-11T12:28:20.390840917-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -15,12 +15,12 @@ entries:
       condition: documentService.enabled
       name: ibm-document-service-prod
       repository: ""
-      version: 1.1.7
+      version: 1.1.8
     - alias: as4Service
       condition: as4Service.enabled
       name: ibm-as4service-prod
       repository: ""
-      version: 1.0.7
+      version: 1.0.8
     description: IBM Sterling B2B Integrator helps companies integrate complex B2B
       EDI processes with their partner communities. Organizations get a single, flexible
       B2B platform that supports most communication protocols, helps secure your B2B
@@ -31,7 +31,7 @@ entries:
       For additional details regarding install parameters check https://www.ibm.com/docs/en/b2b-integrator/6.2.1?topic=integrator-installing-sterling-b2b-using-certified-container.
       License By installing this product you accept the license terms https://ibm.biz/B2Bi_621_withRHO
       | https://ibm.biz/B2Bi_621_forRHO
-    digest: 0754a0eaf2dac38526ed3176fb99f34dcc6bd1b7d8803ebd822cbe33a6904dcc
+    digest: d4c8ad6de709e8d3875695bb3eea10f1dc3080a5dbae7a987b26cffe123d5df8
     home: https://www.ibm.com/docs/en/b2b-integrator/6.2.1
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-b2bi-icon.png
     keywords:
@@ -52,14 +52,14 @@ entries:
     name: ibm-b2bi-prod
     type: application
     urls:
-    - ibm-b2bi-prod-3.1.7.tgz
-    version: 3.1.7
+    - ibm-b2bi-prod-3.1.8.tgz
+    version: 3.1.8
   ibm-sfg-prod:
   - annotations:
       charts.openshift.io/name: IBM Sterling File Gateway
     apiVersion: v2
-    appVersion: 6.2.1.3_1
-    created: "2026-11-30T12:27:24.275612201-05:00"
+    appVersion: 6.2.1.3_2
+    created: "2026-12-11T12:28:20.407365563-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -69,12 +69,12 @@ entries:
       condition: documentService.enabled
       name: ibm-document-service-prod
       repository: ""
-      version: 1.1.7
+      version: 1.1.8
     - alias: as4Service
       condition: as4Service.enabled
       name: ibm-as4service-prod
       repository: ""
-      version: 1.0.7
+      version: 1.0.8
     description: IBM Sterling File Gateway lets organizations transfer files between
       partners by using different protocols, conventions for naming files, and file
       formats. A scalable and security-enabled gateway, Sterling File Gateway enables
@@ -84,7 +84,7 @@ entries:
       check https://www.ibm.com/support/knowledgecenter/en/SS3JSW_6.2.1/installing/installing/integrator/InstallingCertifiedContainer.html.
       License By installing this product you accept the license terms https://ibm.biz/SFG_621_withRHO
       | https://ibm.biz/SFG_621_forRHO
-    digest: 2879f7e0e0763b13df1ff62f7418ca5474926d816cc2479d030ebf8f199b2840
+    digest: fae8d12c95c2f72370d55624f785b518f9e60cdcf232faa5209645d27e75b23e
     home: https://www.ibm.com/support/knowledgecenter/SS3JSW_6.2.1/kc_welcome_b2bi.html
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-sfg-icon.png
     keywords:
@@ -104,6 +104,6 @@ entries:
     name: ibm-sfg-prod
     type: application
     urls:
-    - ibm-sfg-prod-3.1.7.tgz
-    version: 3.1.7
-generated: "2026-11-30T12:27:24.227022045-05:00"
+    - ibm-sfg-prod-3.1.8.tgz
+    version: 3.1.8
+generated: "2026-12-11T12:28:20.374038188-05:00"
